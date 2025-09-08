@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "cv-email": {
+      "command": "node",
+      "args": [
+        "dist/index.js"
+      ],
+      "cwd": "~/path/to/cv-email-mcp-server",
+      "env": {
+        "CV_PDF_PATH": "resume.pdf",
+        "SMTP_HOST": "smtp.gmail.com",
+        "SMTP_PORT": "587",
+        "EMAIL_USER": "your-email@gmail.com",
+        "EMAIL_PASSWORD": "your-app-password"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "parse_cv",
+        "ask_cv"
+      ]
+    }
+  }
+}
